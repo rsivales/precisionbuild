@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Como a Precision Build trata os dados enviados pelo website e pelos formulários de contacto no Facebook e Instagram.",
 };
 
-const email = "precisionbuild2026@gmail.com";
+const email = "geral.precisionbuild@gmail.com";
 
 export default function PrivacyPage() {
   return (
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
       </header>
       <main className="privacy-page">
         <h1>Política de Privacidade</h1>
-        <p>Última atualização: 10 de novembro de 2026.</p>
+        <p>Última atualização: 11 de dezembro de 2026.</p>
 
         <h2>Quem trata os seus dados</h2>
         <p>
