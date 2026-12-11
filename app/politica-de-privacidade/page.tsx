@@ -87,6 +87,17 @@ export default function PrivacyPage() {
           quando a lei o exigir.
         </p>
         <p>
+          Para orçamentar e executar a obra que pede, comunicamos os seus dados
+          de contacto e os detalhes do pedido à Paradox Cliff, Lda. (NIPC 519
+          414 705, Volta dos Choupos, 8125-469 Vilamoura, geral@paradoxcliff.pt),
+          a empresa de construção que executa as obras da marca Precision
+          Build. A partir desse momento, a Paradox Cliff trata os dados como
+          responsável independente, apenas para responder ao pedido, orçamentar
+          e executar a obra, e informa-o sobre esse tratamento no primeiro
+          contacto. Não vendemos nem cedemos os seus dados a outras entidades
+          para fins de marketing.
+        </p>
+        <p>
           Quando usa um formulário instantâneo no Facebook ou Instagram, a Meta
           trata dados no âmbito dos seus serviços de acordo com a sua{" "}
           <a href="https://www.facebook.com/privacy/policy/">
