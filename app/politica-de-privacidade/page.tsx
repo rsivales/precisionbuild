@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Como a Precision Build trata os dados enviados pelo website e pelos formulários de contacto no Facebook e Instagram.",
 };
 
-const email = "precisionbuild2026@gmail.com";
+const email = "geral.precisionbuild@gmail.com";
 
 export default function PrivacyPage() {
   return (
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
       </header>
       <main className="privacy-page">
         <h1>Política de Privacidade</h1>
-        <p>Última atualização: 10 de novembro de 2026.</p>
+        <p>Última atualização: 11 de dezembro de 2026.</p>
 
         <h2>Quem trata os seus dados</h2>
         <p>
@@ -85,6 +85,17 @@ export default function PrivacyPage() {
           técnico ou prestador, partilhamos apenas a informação necessária para
           essa intervenção. Podemos comunicar dados às autoridades competentes
           quando a lei o exigir.
+        </p>
+        <p>
+          Para orçamentar e executar a obra que pede, comunicamos os seus dados
+          de contacto e os detalhes do pedido à Paradox Cliff, Lda. (NIPC 519
+          414 705, Volta dos Choupos, 8125-469 Vilamoura, geral@paradoxcliff.pt),
+          a empresa de construção que executa as obras da marca Precision
+          Build. A partir desse momento, a Paradox Cliff trata os dados como
+          responsável independente, apenas para responder ao pedido, orçamentar
+          e executar a obra, e informa-o sobre esse tratamento no primeiro
+          contacto. Não vendemos nem cedemos os seus dados a outras entidades
+          para fins de marketing.
         </p>
         <p>
           Quando usa um formulário instantâneo no Facebook ou Instagram, a Meta
